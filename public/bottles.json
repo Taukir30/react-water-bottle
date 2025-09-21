@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "AquaFresh",
+    "capacityML": 500,
+    "material": "Plastic",
+    "price": 20,
+    "lifespanYears": 1,
+    "canHoldHotAndCold": false,
+    "image": "https://example.com/images/aquafresh.jpg"
+  },
+  {
+    "id": 2,
+    "name": "HydroSteel",
+    "capacityML": 750,
+    "material": "Stainless Steel",
+    "price": 350,
+    "lifespanYears": 10,
+    "canHoldHotAndCold": true,
+    "image": "https://example.com/images/hydrosteel.jpg"
+  },
+  {
+    "id": 3,
+    "name": "EcoGlass",
+    "capacityML": 1000,
+    "material": "Glass",
+    "price": 200,
+    "lifespanYears": 5,
+    "canHoldHotAndCold": true,
+    "image": "https://example.com/images/ecoglass.jpg"
+  },
+  {
+    "id": 4,
+    "name": "SportFlex",
+    "capacityML": 600,
+    "material": "BPA-Free Plastic",
+    "price": 120,
+    "lifespanYears": 2,
+    "canHoldHotAndCold": false,
+    "image": "https://example.com/images/sportflex.jpg"
+  },
+  {
+    "id": 5,
+    "name": "ThermoMate",
+    "capacityML": 500,
+    "material": "Insulated Steel",
+    "price": 450,
+    "lifespanYears": 8,
+    "canHoldHotAndCold": true,
+    "image": "https://example.com/images/thermomate.jpg"
+  }
+]
